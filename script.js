@@ -6,13 +6,13 @@ const cvData = {
   location: { en: "Hanoi, Vietnam", vi: "Hà Nội, Việt Nam" },
   linkedin: "https://www.linkedin.com/in/vu-van-duc",
   summary: {
-    en: "Fullstack Engineer with 5+ years of experience building web applications across banking, e-commerce, and Web3. Currently developing banking features for VPBank using Java Spring Boot, ASP.NET, React, and Angular.",
-    vi: "Kỹ sư Fullstack với hơn 5 năm kinh nghiệm phát triển ứng dụng web trong lĩnh vực ngân hàng, thương mại điện tử và Web3. Hiện đang phát triển các tính năng ngân hàng cho VPBank với Java Spring Boot, ASP.NET, React và Angular."
+    en: "Fullstack Engineer with 5+ years of experience building web applications across banking, e-commerce, and Web3. Currently working onsite at VPBank, developing banking features with Java Spring Boot, ASP.NET, React, and Angular.",
+    vi: "Kỹ sư Fullstack với hơn 5 năm kinh nghiệm phát triển ứng dụng web trong lĩnh vực ngân hàng, thương mại điện tử và Web3. Hiện đang làm onsite tại VPBank, phát triển các tính năng ngân hàng với Java Spring Boot, ASP.NET, React và Angular."
   },
   experience: [
     {
-      company: "VPBank", role: { en: "Fullstack Engineer", vi: "Kỹ sư Fullstack" }, date: "06/2026 – Present",
-      context: { en: "Internal banking systems", vi: "Hệ thống nội bộ ngân hàng" },
+      company: "Sphinx", role: { en: "Fullstack Engineer", vi: "Kỹ sư Fullstack" }, date: "06/2026 – Present",
+      context: { en: "Client: VPBank (onsite) · Internal banking systems", vi: "Khách hàng: VPBank (onsite) · Hệ thống nội bộ ngân hàng" },
       summary: { en: "Internal systems for VPBank covering data processing, notarization, legal-fee tracking, and document management.", vi: "Các hệ thống nội bộ của VPBank về xử lý dữ liệu, công chứng, theo dõi án phí và quản lý văn bản." },
       highlights: [
         { en: "Built SQL data-processing jobs on SQL Server using SQL Server Data Tools (SSDT) to prepare data for downstream banking systems.", vi: "Xây dựng các job xử lý dữ liệu bằng SQL trên SQL Server với SQL Server Data Tools (SSDT), chuẩn bị dữ liệu cho các hệ thống nghiệp vụ." },

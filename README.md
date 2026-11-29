@@ -25,3 +25,13 @@ Import the GitHub repository into Vercel. Choose **Other** as the framework pres
 ## Resume source
 
 The content combines `Vu Van Duc - Fullstack Engineer.pdf` and `SPHINX_Vu Van Duc_Fullstack.pdf`. Where the two versions differ, the concise engineer CV is used for the public profile. The education years (2018–2023) are taken from the Sphinx CV; the engineer CV confirms the degree and honors.
+
+## Published pages
+
+`python3 build.py` builds the site into `_site/` (the GitHub Pages workflow runs it on every push):
+
+- `/fullstack/` — the CV as written in `index.html`
+- `/java/` — the Java-focused version; its differences live in `variants.java` in `script.js`
+- `/` — redirects to `/fullstack/`
+
+Preview locally with `python3 build.py && python3 -m http.server -d _site`.

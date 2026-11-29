@@ -101,6 +101,57 @@ const copy = {
   vi: { skip: "Chuyển đến nội dung", availability: "SẴN SÀNG ĐÓN CƠ HỘI MỚI", role: "Kỹ sư Fullstack", contact: "Liên hệ với tôi", print: "In CV", contactLabel: "LIÊN HỆ", location: "Hà Nội, Việt Nam", focusLabel: "CHUYÊN MÔN", focus: "Sản phẩm web · Hệ thống mở rộng", experienceTitle: "Kinh nghiệm", projectsTitle: "Dự án cá nhân", skillsTitle: "Kỹ năng", educationTitle: "Học vấn", backToTop: "Lên đầu trang ↑", footerNote: "Tối ưu cho bản in.", period: "Hiện tại", tech: "CÔNG NGHỆ", team: "Team {n} người" }
 };
 
+// Role-specific versions of the CV. A page opts in with <html data-variant="name"> (see java/index.html).
+// Each one only reorders or re-words real content from cvData above.
+const variants = {
+  java: {
+    role: { en: "Java Fullstack Engineer", vi: "Kỹ sư Java Fullstack" },
+    summary: {
+      en: "Fullstack Engineer with 5+ years of experience, with backend work in Java Spring Boot for banking and enterprise systems. Currently working onsite at VPBank, building internal banking systems with Java Spring Boot, ASP.NET, and SQL Server.",
+      vi: "Kỹ sư Fullstack với hơn 5 năm kinh nghiệm, trong đó có kinh nghiệm backend Java Spring Boot cho hệ thống ngân hàng và doanh nghiệp. Hiện đang làm onsite tại VPBank, phát triển các hệ thống nội bộ ngân hàng với Java Spring Boot, ASP.NET và SQL Server."
+    },
+    skillOrder: ["Backend", "Database", "Frontend", "State & data", "Tools & practices", "AI-assisted development"],
+    skillValues: {
+      Backend: "Java Spring Boot, ASP.NET, Node.js, NestJS, REST APIs",
+      Database: "SQL Server, MySQL, PostgreSQL, MongoDB"
+    },
+    experience: {
+      Sphinx: {
+        role: { en: "Fullstack Engineer (Java)", vi: "Kỹ sư Fullstack (Java)" },
+        order: [1, 2, 3, 0, 4],
+        tags: ["Java Spring Boot", "ASP.NET", "SQL Server", "SSDT", "React", "Angular"]
+      },
+      "Bino Media": { order: [1, 2] },
+      "Jart Holding": { order: [1, 2] },
+      "Alpha Block": { order: [2, 4, 3, 5] },
+      Globits: {
+        highlights: [
+          { en: "Developed backend services for enterprise applications with Java Spring Boot.", vi: "Phát triển dịch vụ backend cho các ứng dụng doanh nghiệp bằng Java Spring Boot." },
+          { en: "Built REST APIs on MySQL for internal business systems, with React and Angular frontends.", vi: "Xây dựng REST API trên MySQL cho hệ thống nghiệp vụ nội bộ, kèm giao diện React và Angular." },
+          { en: "Improved system reliability and resolved critical production issues.", vi: "Nâng cao độ ổn định hệ thống và xử lý các sự cố production nghiêm trọng." }
+        ],
+        tags: ["Java Spring Boot", "REST APIs", "MySQL", "React", "Angular"]
+      }
+    }
+  }
+};
+
+const variant = variants[document.documentElement.dataset.variant];
+if (variant) {
+  copy.en.role = variant.role.en;
+  copy.vi.role = variant.role.vi;
+  cvData.title = variant.role;
+  cvData.summary = variant.summary;
+  cvData.skills = variant.skillOrder.map((name) => cvData.skills.find((skill) => skill.label.en === name)).filter(Boolean)
+    .map((skill) => variant.skillValues[skill.label.en] ? { ...skill, values: variant.skillValues[skill.label.en] } : skill);
+  cvData.experience = cvData.experience.map((item) => {
+    const change = variant.experience[item.company];
+    if (!change) return item;
+    const highlights = change.highlights || (change.order ? change.order.map((index) => item.highlights[index]).filter(Boolean) : item.highlights);
+    return { ...item, ...(change.role ? { role: change.role } : {}), ...(change.tags ? { tags: change.tags } : {}), highlights };
+  });
+}
+
 const store = {
   get(key) { try { return localStorage.getItem(key); } catch { return null; } },
   set(key, value) { try { localStorage.setItem(key, value); } catch {} }

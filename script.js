@@ -107,12 +107,12 @@ const variants = {
   java: {
     role: { en: "Java Fullstack Engineer", vi: "Kỹ sư Java Fullstack" },
     summary: {
-      en: "Fullstack Engineer with 5+ years of experience, with backend work in Java Spring Boot for banking and enterprise systems. Currently working onsite at VPBank, building internal banking systems with Java Spring Boot, ASP.NET, and SQL Server.",
-      vi: "Kỹ sư Fullstack với hơn 5 năm kinh nghiệm, trong đó có kinh nghiệm backend Java Spring Boot cho hệ thống ngân hàng và doanh nghiệp. Hiện đang làm onsite tại VPBank, phát triển các hệ thống nội bộ ngân hàng với Java Spring Boot, ASP.NET và SQL Server."
+      en: "Fullstack Engineer with 5+ years of experience, including Java Spring Boot backend development for banking and enterprise systems. Currently working onsite at VPBank, building internal banking systems with Java Spring Boot, ASP.NET, and SQL Server.",
+      vi: "Kỹ sư Fullstack với hơn 5 năm kinh nghiệm, trong đó có phát triển backend Java Spring Boot cho hệ thống ngân hàng và doanh nghiệp. Hiện đang làm onsite tại VPBank, phát triển các hệ thống nội bộ ngân hàng với Java Spring Boot, ASP.NET và SQL Server."
     },
     skillOrder: ["Backend", "Database", "Frontend", "State & data", "Tools & practices", "AI-assisted development"],
     skillValues: {
-      Backend: "Java Spring Boot, ASP.NET, Node.js, NestJS, REST APIs",
+      Backend: "Java, Spring Boot, ASP.NET, Node.js, NestJS, REST APIs",
       Database: "SQL Server, MySQL, PostgreSQL, MongoDB"
     },
     experience: {

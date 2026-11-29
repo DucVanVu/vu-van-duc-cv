@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Build the published site into _site/.
 
-  /            -> same CV as /fullstack/ (no redirect)
+  /            -> nothing (404); only the two pages below exist
   /fullstack/  -> the CV as written in index.html
   /java/       -> the Java-focused version (see `variants.java` in script.js)
 
@@ -53,7 +53,5 @@ for slug, html in (("fullstack", page("fullstack")), ("java", java(page("java"))
     (OUT / slug).mkdir()
     (OUT / slug / "index.html").write_text(html)
 
-# The site root shows the same CV as /fullstack/, with no redirect.
-home = swap(source, f'<link rel="canonical" href="{BASE}">', f'<link rel="canonical" href="{BASE}fullstack/">')
-(OUT / "index.html").write_text(home)
+# No page is written at the site root on purpose: only /fullstack/ and /java/ exist.
 print("built", OUT)

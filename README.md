@@ -32,6 +32,6 @@ The content combines `Vu Van Duc - Fullstack Engineer.pdf` and `SPHINX_Vu Van Du
 
 - `/fullstack/` — the CV as written in `index.html`
 - `/java/` — the Java-focused version; its differences live in `variants.java` in `script.js`
-- `/` — redirects to `/fullstack/`
+- `/` — shows the same CV as `/fullstack/`
 
 Preview locally with `python3 build.py && python3 -m http.server -d _site`.

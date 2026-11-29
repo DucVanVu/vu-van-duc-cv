@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Build the published site into _site/.
 
-  /            -> redirects to /fullstack/
+  /            -> same CV as /fullstack/ (no redirect)
   /fullstack/  -> the CV as written in index.html
   /java/       -> the Java-focused version (see `variants.java` in script.js)
 
@@ -53,8 +53,7 @@ for slug, html in (("fullstack", page("fullstack")), ("java", java(page("java"))
     (OUT / slug).mkdir()
     (OUT / slug / "index.html").write_text(html)
 
-# Old links to the site root keep working (and keep their link preview) but land on /fullstack/.
-home = swap(source, f'<link rel="canonical" href="{BASE}">',
-            f'<link rel="canonical" href="{BASE}fullstack/">\n  <meta http-equiv="refresh" content="0; url=fullstack/">')
+# The site root shows the same CV as /fullstack/, with no redirect.
+home = swap(source, f'<link rel="canonical" href="{BASE}">', f'<link rel="canonical" href="{BASE}fullstack/">')
 (OUT / "index.html").write_text(home)
 print("built", OUT)

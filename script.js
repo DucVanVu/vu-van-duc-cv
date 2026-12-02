@@ -93,7 +93,7 @@ const cvData = {
     { label: { en: "Tools & practices", vi: "Công cụ & quy trình" }, values: "Git, Docker, CI/CD, GitHub Actions, SEO, performance optimization, Agile/Scrum" },
     { label: { en: "AI-assisted development", vi: "Phát triển với AI" }, featured: true, values: ["Claude Code", "Codex", "Gemini", "Antigravity", "Cursor"] }
   ],
-  education: [{ school: { en: "Academy of Cryptography Techniques (KMA)", vi: "Học viện Kỹ thuật Mật mã (KMA)" }, degree: { en: "B.S. in Information Technology · Graduated with Distinction", vi: "Cử nhân Công nghệ thông tin · Tốt nghiệp loại Giỏi" }, date: "2018 – 2023" }]
+  education: [{ school: { en: "Academy of Cryptography Techniques (KMA)", vi: "Học viện Kỹ thuật Mật mã (KMA)" }, degree: { en: "Engineer's Degree in Information Technology · Graduated with Distinction (Very Good)", vi: "Bằng Kỹ sư Công nghệ thông tin · Tốt nghiệp loại Giỏi" }, date: "2018 – 2023" }]
 };
 
 const copy = {

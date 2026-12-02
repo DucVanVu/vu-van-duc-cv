@@ -4,7 +4,7 @@ const cvData = {
   email: "vanducv739@gmail.com",
   phone: "+84345329573",
   location: { en: "Hanoi, Vietnam", vi: "Hà Nội, Việt Nam" },
-  linkedin: "https://www.linkedin.com/in/vu-van-duc",
+  linkedin: "https://www.linkedin.com/in/v%C5%A9-v%C4%83n-%C4%91%E1%BB%A9c-8ba8891a0/",
   summary: {
     en: "Fullstack Engineer with 5+ years of experience building web applications across banking, e-commerce, and Web3. Currently working onsite at VPBank, developing banking features with Java Spring Boot, ASP.NET, React, and Angular.",
     vi: "Kỹ sư Fullstack với hơn 5 năm kinh nghiệm phát triển ứng dụng web trong lĩnh vực ngân hàng, thương mại điện tử và Web3. Hiện đang làm onsite tại VPBank, phát triển các tính năng ngân hàng với Java Spring Boot, ASP.NET, React và Angular."

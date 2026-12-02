@@ -11,7 +11,7 @@ const cvData = {
   },
   experience: [
     {
-      company: "Sphinx", role: { en: "Fullstack Engineer", vi: "Kỹ sư Fullstack" }, date: "06/2026 – Present",
+      company: "Sphinx", role: { en: "Fullstack Engineer", vi: "Kỹ sư Fullstack" }, date: "06/2026 – Present", team: 20,
       context: { en: "Client: VPBank (onsite) · Internal banking systems", vi: "Khách hàng: VPBank (onsite) · Hệ thống nội bộ ngân hàng" },
       summary: { en: "Internal systems for VPBank covering data processing, notarization, legal-fee tracking, and document management.", vi: "Các hệ thống nội bộ của VPBank về xử lý dữ liệu, công chứng, theo dõi án phí và quản lý văn bản." },
       highlights: [
@@ -24,7 +24,7 @@ const cvData = {
       tags: ["Java Spring Boot", "ASP.NET", "React", "Angular", "SQL Server", "SSDT"]
     },
     {
-      company: "Bino Media", role: { en: "Frontend Engineer", vi: "Kỹ sư Frontend" }, date: "11/2025 – 05/2026", team: 7,
+      company: "Bino Media", role: { en: "Frontend Engineer", vi: "Kỹ sư Frontend" }, date: "11/2025 – 05/2026", team: 15,
       context: { en: "Community-based social platform", vi: "Nền tảng mạng xã hội cộng đồng" },
       summary: { en: "A social networking platform where users create content, interact, and join real-time discussions, with scalable content feeds powered by a GraphQL-based architecture.", vi: "Nền tảng mạng xã hội cho phép người dùng tạo nội dung, tương tác và thảo luận theo thời gian thực, với news feed có khả năng mở rộng trên kiến trúc GraphQL." },
       highlights: [
@@ -35,7 +35,7 @@ const cvData = {
       tags: ["React", "Next.js", "GraphQL", "TypeScript", "Zustand", "React Query"]
     },
     {
-      company: "Jart Holding", role: { en: "Fullstack Engineer", vi: "Kỹ sư Fullstack" }, date: "03/2025 – 11/2025",
+      company: "Jart Holding", role: { en: "Fullstack Engineer", vi: "Kỹ sư Fullstack" }, date: "03/2025 – 11/2025", team: 17,
       context: { en: "Print-on-demand e-commerce & product management", vi: "Thương mại điện tử in theo yêu cầu & quản lý sản phẩm" },
       summary: { en: "A print-on-demand platform that lets merchants create, manage, and sell customized products, covering product catalogs, order processing, and business workflows on a multi-service architecture.", vi: "Nền tảng in theo yêu cầu (POD) giúp người bán tạo, quản lý và bán sản phẩm tùy biến; bao gồm danh mục sản phẩm, xử lý đơn hàng và quy trình nghiệp vụ trên kiến trúc multi-service." },
       highlights: [
@@ -46,7 +46,7 @@ const cvData = {
       tags: ["Vue.js", "React", "Node.js", "REST APIs"]
     },
     {
-      company: "Alpha Block", role: { en: "Fullstack Engineer", vi: "Kỹ sư Fullstack" }, date: "09/2022 – 03/2025", team: 7,
+      company: "Alpha Block", role: { en: "Fullstack Engineer", vi: "Kỹ sư Fullstack" }, date: "09/2022 – 03/2025", team: 8,
       context: { en: "Web3 application platform", vi: "Nền tảng ứng dụng Web3" },
       summary: { en: "A decentralized platform integrating MetaMask and WalletConnect for on-chain interactions, with real-time blockchain data served through GraphQL and indexing services.", vi: "Nền tảng phi tập trung tích hợp ví MetaMask và WalletConnect cho các tương tác on-chain, cung cấp dữ liệu blockchain theo thời gian thực qua GraphQL và dịch vụ indexing." },
       highlights: [
@@ -60,7 +60,7 @@ const cvData = {
       tags: ["React", "Next.js", "NestJS", "GraphQL", "SubQuery", "PostgreSQL"]
     },
     {
-      company: "Globits", role: { en: "Fullstack Engineer", vi: "Kỹ sư Fullstack" }, date: "07/2021 – 05/2022", team: 7,
+      company: "Globits", role: { en: "Fullstack Engineer", vi: "Kỹ sư Fullstack" }, date: "07/2021 – 05/2022", team: 6,
       context: { en: "Enterprise systems", vi: "Hệ thống doanh nghiệp" },
       summary: { en: "Internal enterprise software supporting business operations, with modules for data management, reporting, and process automation.", vi: "Phần mềm doanh nghiệp nội bộ hỗ trợ vận hành, gồm các module quản lý dữ liệu, báo cáo và tự động hóa quy trình." },
       highlights: [

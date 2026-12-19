@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Build the published site into _site/.
 
-  /            -> nothing (404); only the two pages below exist
+  /            -> nothing (404)
+  /frontend/   -> the frontend-focused version
   /fullstack/  -> the CV as written in index.html
   /java/       -> the Java-focused version (see `variants.java` in script.js)
 
@@ -13,6 +14,7 @@ ROOT = pathlib.Path(__file__).resolve().parent
 OUT = ROOT / "_site"
 BASE = "https://ducvanvu.github.io/vu-van-duc-cv/"
 JAVA_DESC = "Java Fullstack Engineer · 5+ years of experience, with Java Spring Boot backend work for banking and enterprise systems."
+FRONTEND_DESC = "Frontend Engineer with 5+ years in web development, specializing in React, Next.js, TypeScript, and web performance."
 
 source = (ROOT / "index.html").read_text()
 
@@ -31,15 +33,21 @@ def page(slug):
     return html
 
 
-def java(html):
-    html = swap(html, '<html lang="en">', '<html lang="en" data-variant="java">')
-    html = swap(html, "Vu Van Duc — Fullstack Engineer", "Vu Van Duc — Java Fullstack Engineer")
-    html = swap(html, 'data-i18n="role">Fullstack Engineer<', 'data-i18n="role">Java Fullstack Engineer<')
-    html = swap(html, f"{BASE}og-image.png", f"{BASE}og-image-java.png")
+def focused_page(slug, role, description, image=None):
+    html = page(slug)
+    html = swap(html, '<html lang="en">', f'<html lang="en" data-variant="{slug}">')
+    html = swap(html, "Vu Van Duc — Fullstack Engineer", f"Vu Van Duc — {role}")
+    html = swap(html, 'data-i18n="role">Fullstack Engineer<', f'data-i18n="role">{role}<')
+    if image:
+        html = swap(html, f"{BASE}og-image.png", f"{BASE}{image}")
+    else:
+        # The default artwork includes the Fullstack title.
+        html = re.sub(r'^  <meta (?:property="og:image|name="twitter:image).*\n', '', html, flags=re.M)
+        html = swap(html, 'summary_large_image', 'summary')
     html = swap(html, '<link rel="canonical"', '<meta name="robots" content="noindex">\n  <link rel="canonical"')
     html, count = re.subn(
         r'(<meta (?:name="description"|property="og:description"|name="twitter:description") content=")[^"]*(">)',
-        lambda m: m.group(1) + JAVA_DESC + m.group(2), html)
+        lambda m: m.group(1) + description + m.group(2), html)
     assert count == 3, count
     return html
 
@@ -49,9 +57,13 @@ OUT.mkdir()
 for name in ("styles.css", "script.js", "og-image.png", "og-image-java.png"):
     shutil.copy(ROOT / name, OUT / name)
 
-for slug, html in (("fullstack", page("fullstack")), ("java", java(page("java")))):
+pages = {
+    "fullstack": page("fullstack"),
+    "java": focused_page("java", "Java Fullstack Engineer", JAVA_DESC, "og-image-java.png"),
+    "frontend": focused_page("frontend", "Frontend Engineer", FRONTEND_DESC),
+}
+for slug, html in pages.items():
     (OUT / slug).mkdir()
     (OUT / slug / "index.html").write_text(html)
 
-# No page is written at the site root on purpose: only /fullstack/ and /java/ exist.
 print("built", OUT)

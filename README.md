@@ -31,6 +31,7 @@ The content combines `Vu Van Duc - Fullstack Engineer.pdf` and `SPHINX_Vu Van Du
 `python3 build.py` builds the site into `_site/` (the GitHub Pages workflow runs it on every push):
 
 - `/fullstack/` — the CV as written in `index.html`
+- `/frontend/` — the frontend CV defined in `variants.frontend` in `script.js`
 - `/java/` — the Java-focused version; its differences live in `variants.java` in `script.js`
 - `/` — intentionally empty (404)
 

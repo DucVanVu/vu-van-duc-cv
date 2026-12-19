@@ -104,6 +104,54 @@ const copy = {
 // Role-specific versions of the CV. A page opts in with <html data-variant="name"> (see java/index.html).
 // Each one only reorders or re-words real content from cvData above.
 const variants = {
+  frontend: {
+    role: { en: "Frontend Engineer", vi: "Kỹ sư Frontend" },
+    summary: {
+      en: "Frontend Engineer with 5+ years in web development. I build interfaces with React, Next.js, and TypeScript, with a focus on reusable components and web performance. At Bino Media, I reduced page load time by 30% and improved Core Web Vitals.",
+      vi: "Kỹ sư Frontend với hơn 5 năm kinh nghiệm phát triển ứng dụng web. Tôi xây dựng giao diện bằng React, Next.js và TypeScript, tập trung vào thiết kế component tái sử dụng và tối ưu hiệu năng. Tại Bino Media, tôi đã giảm 30% thời gian tải trang và cải thiện các chỉ số Core Web Vitals."
+    },
+    skillOrder: ["Frontend", "State & data", "Tools & practices", "Backend", "AI-assisted development"],
+    skillValues: {
+      Frontend: "React, Next.js, TypeScript, JavaScript (ES6+), Vue.js, Angular",
+      "State & data": "React Query, Zustand, Redux, GraphQL, REST APIs",
+      "Tools & practices": "Core Web Vitals, lazy loading, code splitting, SEO, Git, CI/CD",
+      Backend: "Node.js, NestJS, Java Spring Boot, ASP.NET"
+    },
+    experience: {
+      Sphinx: {
+        highlights: [
+          { en: "Built the user interface and integrated APIs for VPBank’s notarization portal.", vi: "Xây dựng giao diện và tích hợp API cho cổng công chứng của VPBank." },
+          { en: "Developed a document management module that assigns document numbers automatically.", vi: "Phát triển phân hệ quản lý văn bản với chức năng tự động cấp số văn bản." }
+        ],
+        tags: ["React", "Angular", "Java Spring Boot", "ASP.NET"]
+      },
+      "Bino Media": {
+        order: [2, 0, 1],
+        tags: ["React", "Next.js", "TypeScript", "React Query", "Zustand", "GraphQL"]
+      },
+      "Jart Holding": {
+        highlights: [
+          { en: "Designed the frontend architecture for a print-on-demand platform using Vue.js and React.", vi: "Thiết kế kiến trúc frontend cho nền tảng in theo yêu cầu với Vue.js và React." },
+          { en: "Built reusable UI components and integrated REST APIs for managing products and orders.", vi: "Xây dựng các component dùng chung và tích hợp REST API cho giao diện quản lý sản phẩm và đơn hàng." }
+        ],
+        tags: ["Vue.js", "React", "REST APIs"]
+      },
+      "Alpha Block": {
+        order: [1, 5, 3, 4],
+        tags: ["React", "Next.js", "GraphQL", "MetaMask", "WalletConnect"]
+      },
+      Globits: {
+        order: [1, 2],
+        tags: ["React", "Angular", "REST APIs"]
+      }
+    },
+    projects: {
+      "https://studytoeic.vercel.app": {
+        order: [1, 0],
+        tags: ["Next.js", "App Router", "REST APIs"]
+      }
+    }
+  },
   java: {
     role: { en: "Java Fullstack Engineer", vi: "Kỹ sư Java Fullstack" },
     summary: {
@@ -144,12 +192,13 @@ if (variant) {
   cvData.summary = variant.summary;
   cvData.skills = variant.skillOrder.map((name) => cvData.skills.find((skill) => skill.label.en === name)).filter(Boolean)
     .map((skill) => variant.skillValues[skill.label.en] ? { ...skill, values: variant.skillValues[skill.label.en] } : skill);
-  cvData.experience = cvData.experience.map((item) => {
-    const change = variant.experience[item.company];
+  function customize(item, change) {
     if (!change) return item;
     const highlights = change.highlights || (change.order ? change.order.map((index) => item.highlights[index]).filter(Boolean) : item.highlights);
     return { ...item, ...(change.role ? { role: change.role } : {}), ...(change.tags ? { tags: change.tags } : {}), highlights };
-  });
+  }
+  cvData.experience = cvData.experience.map((item) => customize(item, variant.experience[item.company]));
+  cvData.projects = cvData.projects.map((item) => customize(item, variant.projects?.[item.link]));
 }
 
 const store = {

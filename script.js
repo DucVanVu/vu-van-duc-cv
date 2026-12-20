@@ -35,7 +35,7 @@ const cvData = {
       tags: ["React", "Next.js", "GraphQL", "TypeScript", "Zustand", "React Query"]
     },
     {
-      company: "Jart Holding", role: { en: "Fullstack Engineer", vi: "Kỹ sư Fullstack" }, date: "03/2025 – 11/2025", team: 9,
+      company: "Iart Holding", role: { en: "Fullstack Engineer", vi: "Kỹ sư Fullstack" }, date: "03/2025 – 11/2025", team: 9,
       context: { en: "Print-on-demand e-commerce & product management", vi: "Thương mại điện tử in theo yêu cầu & quản lý sản phẩm" },
       summary: { en: "A print-on-demand platform that lets merchants create, manage, and sell customized products, covering product catalogs, order processing, and business workflows on a multi-service architecture.", vi: "Nền tảng in theo yêu cầu (POD) giúp người bán tạo, quản lý và bán sản phẩm tùy biến; bao gồm danh mục sản phẩm, xử lý đơn hàng và quy trình nghiệp vụ trên kiến trúc multi-service." },
       highlights: [
@@ -107,47 +107,65 @@ const variants = {
   frontend: {
     role: { en: "Frontend Engineer", vi: "Kỹ sư Frontend" },
     summary: {
-      en: "Frontend Engineer with 5+ years in web development. I build interfaces with React, Next.js, and TypeScript, with a focus on reusable components and web performance. At Bino Media, I reduced page load time by 30% and improved Core Web Vitals.",
-      vi: "Kỹ sư Frontend với hơn 5 năm kinh nghiệm phát triển ứng dụng web. Tôi xây dựng giao diện bằng React, Next.js và TypeScript, tập trung vào thiết kế component tái sử dụng và tối ưu hiệu năng. Tại Bino Media, tôi đã giảm 30% thời gian tải trang và cải thiện các chỉ số Core Web Vitals."
+      en: "Frontend Engineer with 5+ years of experience building web interfaces for banking, e-commerce and enterprise applications. I led the frontend architecture design for a merchant platform, translated business requirements into technical designs and built accessible interfaces from Figma wireframes for desktop and mobile. Onsite at VPBank, I take internal banking features from requirements analysis through testing and release.",
+      vi: "Kỹ sư Frontend với hơn 5 năm kinh nghiệm phát triển giao diện web cho ngân hàng, thương mại điện tử và hệ thống doanh nghiệp. Tôi từng chủ trì thiết kế kiến trúc frontend cho nền tảng bán hàng, chuyển yêu cầu nghiệp vụ thành tài liệu thiết kế kỹ thuật và xây dựng giao diện cho máy tính và điện thoại từ wireframe trên Figma, chú trọng khả năng tiếp cận. Hiện tôi làm việc tại VPBank, phụ trách các tính năng nội bộ từ phân tích yêu cầu đến kiểm thử và triển khai."
     },
-    skillOrder: ["Frontend", "State & data", "Tools & practices", "Backend", "AI-assisted development"],
-    skillValues: {
-      Frontend: "React, Next.js, TypeScript, JavaScript (ES6+), Vue.js, Angular",
-      "State & data": "React Query, Zustand, Redux, GraphQL, REST APIs",
-      "Tools & practices": "Core Web Vitals, lazy loading, code splitting, SEO, Git, CI/CD",
-      Backend: "Node.js, NestJS, Java Spring Boot, ASP.NET"
-    },
+    skills: [
+      { label: { en: "Languages", vi: "Ngôn ngữ" }, values: "JavaScript (ES6+), TypeScript, HTML5, CSS3, SCSS" },
+      { label: { en: "Frameworks & libraries", vi: "Framework & thư viện" }, values: "React, Next.js, Vue.js, Angular, AngularJS, jQuery, Bootstrap" },
+      { label: { en: "UI & performance", vi: "UI & hiệu năng" }, values: { en: "Figma, responsive design, web accessibility, Core Web Vitals", vi: "Figma, thiết kế responsive, khả năng tiếp cận web, Core Web Vitals" } },
+      { label: { en: "Testing", vi: "Kiểm thử" }, values: { en: "Unit testing React components with Jest and React Testing Library", vi: "Kiểm thử đơn vị cho các thành phần React bằng Jest và React Testing Library" } },
+      { label: { en: "APIs & state", vi: "API & trạng thái" }, values: "REST APIs, GraphQL, React Query, Redux, Zustand" },
+      { label: { en: "Documentation", vi: "Tài liệu kỹ thuật" }, values: { en: "Technical design documents, API documentation, sequence diagrams and flowcharts", vi: "Tài liệu thiết kế kỹ thuật, tài liệu API, biểu đồ tuần tự và lưu đồ" } },
+      { label: { en: "Tools & process", vi: "Công cụ & quy trình" }, values: "Git, CI/CD, Agile/Scrum" },
+      { label: { en: "English", vi: "Tiếng Anh" }, values: { en: "Reading technical documentation and communicating at work", vi: "Đọc hiểu tài liệu kỹ thuật và giao tiếp trong công việc" } }
+    ],
     experience: {
       Sphinx: {
+        summary: { en: "Internal tools for VPBank staff handling notarization, court fees and document management.", vi: "Công cụ nội bộ hỗ trợ nhân viên VPBank xử lý nghiệp vụ công chứng, án phí và quản lý văn bản." },
         highlights: [
-          { en: "Built the user interface and integrated APIs for VPBank’s notarization portal.", vi: "Xây dựng giao diện và tích hợp API cho cổng công chứng của VPBank." },
-          { en: "Developed a document management module that assigns document numbers automatically.", vi: "Phát triển phân hệ quản lý văn bản với chức năng tự động cấp số văn bản." }
+          { en: "Worked directly with the system analyst to clarify business rules and translate them into React and Angular features.", vi: "Làm việc trực tiếp với chuyên viên phân tích hệ thống để làm rõ quy tắc nghiệp vụ và triển khai các tính năng bằng React và Angular." },
+          { en: "Built the notarization portal’s user interface and backend APIs, then tested and deployed the features I developed.", vi: "Xây dựng giao diện và API backend cho cổng công chứng, trực tiếp kiểm thử và triển khai các tính năng mình phụ trách." },
+          { en: "Automated document numbering and alerted staff when cases qualified for a refund of court fee advances.", vi: "Tự động hóa việc cấp số văn bản và xây dựng công cụ cảnh báo hồ sơ đủ điều kiện hoàn tạm ứng án phí." }
         ],
         tags: ["React", "Angular", "Java Spring Boot", "ASP.NET"]
       },
       "Bino Media": {
-        order: [2, 0, 1],
+        highlights: [
+          { en: "Cut page load time by 30% and improved Core Web Vitals (LCP and CLS) through lazy loading, code splitting and image optimization.", vi: "Giảm 30% thời gian tải trang và cải thiện Core Web Vitals (LCP và CLS) nhờ tải theo nhu cầu, tách mã và tối ưu hình ảnh." },
+          { en: "Integrated GraphQL APIs to keep data in sync across the React and Next.js frontend.", vi: "Tích hợp API GraphQL để đồng bộ dữ liệu trên giao diện React và Next.js." },
+          { en: "Worked with product managers, backend engineers and QA to deliver features for the social platform.", vi: "Phối hợp với quản lý sản phẩm, kỹ sư backend và đội QA để phát triển và bàn giao tính năng cho nền tảng mạng xã hội." }
+        ],
         tags: ["React", "Next.js", "TypeScript", "React Query", "Zustand", "GraphQL"]
       },
-      "Jart Holding": {
+      "Iart Holding": {
+        summary: { en: "A print-on-demand platform where merchants customize products and manage orders.", vi: "Nền tảng in theo yêu cầu giúp người bán tùy chỉnh sản phẩm và quản lý đơn hàng." },
+        role: { en: "Frontend Engineer", vi: "Kỹ sư Frontend" },
         highlights: [
-          { en: "Designed the frontend architecture for a print-on-demand platform using Vue.js and React.", vi: "Thiết kế kiến trúc frontend cho nền tảng in theo yêu cầu với Vue.js và React." },
-          { en: "Built reusable UI components and integrated REST APIs for managing products and orders.", vi: "Xây dựng các component dùng chung và tích hợp REST API cho giao diện quản lý sản phẩm và đơn hàng." }
+          { en: "Led frontend development and designed the React and Vue.js architecture for the merchant portal.", vi: "Dẫn dắt việc phát triển frontend và thiết kế kiến trúc React và Vue.js cho cổng quản lý của người bán." },
+          { en: "Built a shared component library to keep product and order screens consistent.", vi: "Xây dựng thư viện thành phần giao diện dùng chung để duy trì tính nhất quán giữa các màn hình quản lý sản phẩm và đơn hàng." },
+          { en: "Developed REST APIs and integrated them into the catalog and order management workflows.", vi: "Phát triển REST API và tích hợp vào quy trình quản lý danh mục sản phẩm và đơn hàng." }
         ],
         tags: ["Vue.js", "React", "REST APIs"]
       },
       "Alpha Block": {
-        order: [1, 5, 3, 4],
+        highlights: [
+          { en: "Built wallet connection screens with React and Next.js and queried real-time blockchain data through GraphQL.", vi: "Xây dựng giao diện kết nối ví bằng React và Next.js, truy vấn dữ liệu blockchain theo thời gian thực qua GraphQL." },
+          { en: "Developed reusable components across Web3 products and reduced initial load time with code splitting and lazy loading.", vi: "Phát triển các thành phần dùng chung cho nhiều sản phẩm Web3 và giảm thời gian tải ban đầu bằng cách tách mã và tải theo nhu cầu." }
+        ],
         tags: ["React", "Next.js", "GraphQL", "MetaMask", "WalletConnect"]
       },
       Globits: {
-        order: [1, 2],
-        tags: ["React", "Angular", "REST APIs"]
+        highlights: [
+          { en: "Developed enterprise interfaces with AngularJS and React, building reusable UI components and REST APIs for internal applications.", vi: "Phát triển giao diện ứng dụng doanh nghiệp bằng AngularJS và React, xây dựng các thành phần giao diện dùng chung và REST API cho hệ thống nội bộ." },
+          { en: "Investigated and fixed critical production issues to improve application reliability.", vi: "Phân tích và khắc phục các lỗi nghiêm trọng trên môi trường vận hành để cải thiện độ ổn định của ứng dụng." }
+        ],
+        tags: ["AngularJS", "React", "Angular", "REST APIs"]
       }
     },
     projects: {
       "https://studytoeic.vercel.app": {
-        order: [1, 0],
+        order: [1, 2],
         tags: ["Next.js", "App Router", "REST APIs"]
       }
     }
@@ -170,7 +188,7 @@ const variants = {
         tags: ["Java Spring Boot", "ASP.NET", "SQL Server", "SSDT", "React", "Angular"]
       },
       "Bino Media": { order: [1, 2] },
-      "Jart Holding": { order: [1, 2] },
+      "Iart Holding": { order: [1, 2] },
       "Alpha Block": { order: [2, 4, 3, 5] },
       Globits: {
         highlights: [
@@ -190,12 +208,12 @@ if (variant) {
   copy.vi.role = variant.role.vi;
   cvData.title = variant.role;
   cvData.summary = variant.summary;
-  cvData.skills = variant.skillOrder.map((name) => cvData.skills.find((skill) => skill.label.en === name)).filter(Boolean)
+  cvData.skills = variant.skills ?? variant.skillOrder.map((name) => cvData.skills.find((skill) => skill.label.en === name)).filter(Boolean)
     .map((skill) => variant.skillValues[skill.label.en] ? { ...skill, values: variant.skillValues[skill.label.en] } : skill);
   function customize(item, change) {
     if (!change) return item;
     const highlights = change.highlights || (change.order ? change.order.map((index) => item.highlights[index]).filter(Boolean) : item.highlights);
-    return { ...item, ...(change.role ? { role: change.role } : {}), ...(change.tags ? { tags: change.tags } : {}), highlights };
+    return { ...item, ...(change.summary ? { summary: change.summary } : {}), ...(change.role ? { role: change.role } : {}), ...(change.tags ? { tags: change.tags } : {}), highlights };
   }
   cvData.experience = cvData.experience.map((item) => customize(item, variant.experience[item.company]));
   cvData.projects = cvData.projects.map((item) => customize(item, variant.projects?.[item.link]));
@@ -212,6 +230,16 @@ const localized = (value) => typeof value === "string" ? value : value[language]
 function render() {
   const t = copy[language];
   document.documentElement.lang = language;
+  if (variant === variants.frontend) {
+    const name = cvData.name[language];
+    document.getElementById("name").firstChild.textContent = name;
+    document.querySelector(".brand span:last-child").textContent = name;
+    document.querySelector(".brand").setAttribute("aria-label", language === "vi" ? "Trang chủ " + name : name + " home");
+    document.querySelector(".toolbar").setAttribute("aria-label", language === "vi" ? "Tùy chọn trang" : "Page controls");
+    document.querySelector(".contact-card").setAttribute("aria-label", language === "vi" ? "Thông tin liên hệ" : "Contact details");
+    document.getElementById("language-toggle").setAttribute("aria-label", language === "vi" ? "Chuyển sang tiếng Anh" : "Switch to Vietnamese");
+    applyTheme(document.documentElement.dataset.theme);
+  }
   document.title = `${cvData.name[language]} — ${t.role}`;
   document.querySelector('meta[name="description"]').content = cvData.summary[language];
   document.querySelector('meta[property="og:title"]').content = document.title;
@@ -222,14 +250,20 @@ function render() {
   const bullets = (list) => `<ul class="highlights">${list.map((point) => `<li>${esc(localized(point))}</li>`).join("")}</ul>`;
   document.getElementById("experience-list").innerHTML = cvData.experience.map((item) => `<article class="experience-item"><div class="experience-top"><h3>${esc(item.company)}</h3><span class="experience-date">${esc(localized(item.date).replace("Present", t.period))}</span></div><p class="experience-role">${esc(localized(item.role))}</p><p class="context">${esc(localized(item.context))}${item.team ? ` · ${esc(t.team.replace("{n}", item.team))}` : ""}</p><p class="summary">${esc(localized(item.summary))}</p>${bullets(item.highlights)}${tags(item.tags)}</article>`).join("");
   document.getElementById("project-list").innerHTML = cvData.projects.map((item) => `<article class="project-card"><div class="project-header"><div><h3>${esc(localized(item.name))}</h3>${item.date ? `<span class="project-date">${esc(item.date)}</span>` : ""}</div>${item.link ? `<a class="project-link" href="${esc(item.link)}" target="_blank" rel="noreferrer">${esc(new URL(item.link).host)} ↗</a>` : ""}</div><p class="summary">${esc(localized(item.summary))}</p>${bullets(item.highlights)}<p class="card-label">${esc(t.tech)}</p>${tags(item.tags)}</article>`).join("");
-  document.getElementById("skills-list").innerHTML = cvData.skills.map((item) => `<div class="skill-group${item.featured ? " skill-group-featured" : ""}"><strong>${esc(localized(item.label))}</strong>${Array.isArray(item.values) ? `<span class="skill-tags">${item.values.map((value) => `<span class="tag">${esc(value)}</span>`).join("")}</span>` : `<span>${esc(item.values)}</span>`}</div>`).join("");
+  document.getElementById("skills-list").innerHTML = cvData.skills.map((item) => `<div class="skill-group${item.featured ? " skill-group-featured" : ""}"><strong>${esc(localized(item.label))}</strong>${Array.isArray(item.values) ? `<span class="skill-tags">${item.values.map((value) => `<span class="tag">${esc(value)}</span>`).join("")}</span>` : `<span>${esc(localized(item.values))}</span>`}</div>`).join("");
   document.getElementById("education-list").innerHTML = cvData.education.map((item) => `<article class="education-item"><h3>${esc(localized(item.school))}</h3><p>${esc(localized(item.degree))}</p><p>${esc(item.date)}</p></article>`).join("");
   document.getElementById("structured-data").textContent = JSON.stringify({ "@context": "https://schema.org", "@type": "Person", name: cvData.name[language], jobTitle: t.role, email: `mailto:${cvData.email}`, telephone: cvData.phone, address: { "@type": "PostalAddress", addressLocality: localized(cvData.location), addressCountry: "VN" }, sameAs: [cvData.linkedin], alumniOf: cvData.education.map((item) => ({ "@type": "CollegeOrUniversity", name: localized(item.school) })) });
 }
 
 function applyTheme(theme) {
   document.documentElement.dataset.theme = theme;
-  document.getElementById("theme-toggle").setAttribute("aria-label", theme === "dark" ? "Switch to light mode" : "Switch to dark mode");
+  const toggle = document.getElementById("theme-toggle");
+  const vi = variant === variants.frontend && language === "vi";
+  const label = vi
+    ? (theme === "dark" ? "Chuyển sang chế độ sáng" : "Chuyển sang chế độ tối")
+    : (theme === "dark" ? "Switch to light mode" : "Switch to dark mode");
+  toggle.setAttribute("aria-label", label);
+  if (variant === variants.frontend) toggle.title = label;
   document.getElementById("theme-icon").textContent = theme === "dark" ? "☼" : "◐";
   document.querySelector('meta[name="theme-color"]').content = theme === "dark" ? "#111714" : "#f5f6f4";
 }

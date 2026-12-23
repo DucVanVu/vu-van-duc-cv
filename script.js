@@ -6,8 +6,8 @@ const cvData = {
   location: { en: "Hanoi, Vietnam", vi: "Hà Nội, Việt Nam" },
   linkedin: "https://www.linkedin.com/in/v%C5%A9-v%C4%83n-%C4%91%E1%BB%A9c-8ba8891a0/",
   summary: {
-    en: "Fullstack Engineer with 5+ years of experience building web applications across banking, e-commerce, and Web3. Currently working onsite at VPBank, developing banking features with Java Spring Boot, ASP.NET, React, and Angular.",
-    vi: "Kỹ sư Fullstack với hơn 5 năm kinh nghiệm phát triển ứng dụng web trong lĩnh vực ngân hàng, thương mại điện tử và Web3. Hiện đang làm onsite tại VPBank, phát triển các tính năng ngân hàng với Java Spring Boot, ASP.NET, React và Angular."
+    en: "Fullstack Engineer with 5+ years of experience building web applications across banking, e-commerce, and Web3. Currently working onsite at VPBank, developing banking features with Java Spring Boot, NodeJS, React, and Angular.",
+    vi: "Kỹ sư Fullstack với hơn 5 năm kinh nghiệm phát triển ứng dụng web trong lĩnh vực ngân hàng, thương mại điện tử và Web3. Hiện đang làm onsite tại VPBank, phát triển các tính năng ngân hàng với Java Spring Boot, NodeJS, React và Angular."
   },
   experience: [
     {
@@ -172,10 +172,7 @@ const variants = {
   },
   java: {
     role: { en: "Java Fullstack Engineer", vi: "Kỹ sư Java Fullstack" },
-    summary: {
-      en: "Fullstack Engineer with 5+ years of experience, including Java Spring Boot backend development for banking and enterprise systems. Currently working onsite at VPBank, building internal banking systems with Java Spring Boot, ASP.NET, and SQL Server.",
-      vi: "Kỹ sư Fullstack với hơn 5 năm kinh nghiệm, trong đó có phát triển backend Java Spring Boot cho hệ thống ngân hàng và doanh nghiệp. Hiện đang làm onsite tại VPBank, phát triển các hệ thống nội bộ ngân hàng với Java Spring Boot, ASP.NET và SQL Server."
-    },
+    summary: cvData.summary,
     skillOrder: ["Backend", "Database", "Frontend", "State & data", "Tools & practices", "AI-assisted development"],
     skillValues: {
       Backend: "Java, Spring Boot, ASP.NET, Node.js, NestJS, REST APIs",

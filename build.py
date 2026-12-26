@@ -13,7 +13,7 @@ import pathlib, re, shutil
 ROOT = pathlib.Path(__file__).resolve().parent
 OUT = ROOT / "_site"
 BASE = "https://ducvanvu.github.io/vu-van-duc-cv/"
-JAVA_DESC = "Java Fullstack Engineer · 5+ years of experience, with Java Spring Boot backend work for banking and enterprise systems."
+JAVA_DESC = "Java Fullstack Engineer with 5+ years in web development. Banking and enterprise applications with Spring Boot, REST APIs, PostgreSQL and SQL Server."
 FRONTEND_DESC = "Frontend Engineer with 5+ years building web interfaces, including internal banking tools at VPBank. React, Angular, Vue.js, TypeScript and REST APIs."
 
 source = (ROOT / "index.html").read_text()
